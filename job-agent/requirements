@@ -1,0 +1,12 @@
+langgraph
+langchain
+langchain-openai
+langchain-core
+pydantic
+pydantic-settings
+python-dotenv
+pypdf
+httpx
+beautifulsoup4
+qdrant-client
+numpy
